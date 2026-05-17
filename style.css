@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #1e1e24;
+    color: #fff;
+    margin: 0;
+    -webkit-tap-highlight-color: transparent; 
+}
+
+h1 {
+    color: #ff4d4d;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#turn-indicator {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #ddd;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 90px);
+    grid-template-rows: repeat(3, 90px);
+    gap: 8px;
+    background-color: #333;
+    padding: 8px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+}
+
+.cell {
+    background-color: #2a2a35;
+    font-size: 2.8rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+@media (hover: hover) {
+    .cell:hover {
+        background-color: #3a3a4a;
+    }
+}
+
+.cell:active {
+    transform: scale(0.95);
+    background-color: #3a3a4a;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #cc3333;
+}
+
+@media (min-width: 400px) {
+    .board {
+        grid-template-columns: repeat(3, 110px);
+        grid-template-rows: repeat(3, 110px);
+    }
+}
